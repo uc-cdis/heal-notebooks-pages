@@ -27,6 +27,9 @@ project:
     - title: Notebooks
       children:
             - file: >-
+                heal-notebooks/notebooks/HDP01498/HDP01498.ipynb
+              title: Fibromyalgia TENS in Physical Therapy Study (FMTIPS)
+            - file: >-
                 heal-reuse-examples/gad2_demographics_example/Notebooks/reuse_example.ipynb
               title: Socioeconomic Predictors of Anxiety
             - file: >-

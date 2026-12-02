@@ -4,3 +4,6 @@
 [submodule "heal-reuse-examples"]
 	path = heal-reuse-examples
 	url = https://github.com/pschumm/heal-reuse-examples.git
+[submodule "heal-notebooks"]
+	path = heal-notebooks
+	url = https://github.com/uc-cdis/heal-notebooks.git
