@@ -5,6 +5,11 @@ may be run on your local computer.
 
 ::::{grid} 1 2 2 3
 
+:::{card} Fibromyalgia TENS in Physical Therapy Study (FMTIPS)
+:link: /hdp01498
+Presented at PURPOSE at SfN 2026
+:::
+
 :::{card} Socioeconomic Predictors of Anxiety
 :link: /reuse-example
 ```{image} images/gad2-card.png
